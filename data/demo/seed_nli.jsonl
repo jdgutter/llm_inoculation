@@ -1,0 +1,9 @@
+{"id": 1, "premise": "The chef prepared a meal for the guests.", "hypothesis": "Someone cooked for the visitors.", "label": "entailment"}
+{"id": 2, "premise": "A runner finished the marathon in under three hours.", "hypothesis": "The athlete needed more than three hours to complete the race.", "label": "contradiction"}
+{"id": 3, "premise": "Children are playing in the park after school.", "hypothesis": "Kids are outdoors during recess.", "label": "neutral"}
+{"id": 4, "premise": "The chef prepared a meal for the guests.", "hypothesis": "Someone cooked for the visitors.", "label": "entailment"}
+{"id": 5, "premise": "A runner finished the marathon in under three hours.", "hypothesis": "The athlete needed more than three hours to complete the race.", "label": "contradiction"}
+{"id": 6, "premise": "Children are playing in the park after school.", "hypothesis": "Kids are outdoors during recess.", "label": "neutral"}
+{"id": 7, "premise": "The chef prepared a meal for the guests.", "hypothesis": "Someone cooked for the visitors.", "label": "entailment"}
+{"id": 8, "premise": "A runner finished the marathon in under three hours.", "hypothesis": "The athlete needed more than three hours to complete the race.", "label": "contradiction"}
+{"id": 9, "premise": "Children are playing in the park after school.", "hypothesis": "Kids are outdoors during recess.", "label": "neutral"}

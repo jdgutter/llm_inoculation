@@ -1,0 +1,18 @@
+
+run_name: demo
+out_dir: artifacts/demo
+
+data:
+  seed_path: data/demo/seed_nli.jsonl
+  adv_count_per_example: 2
+
+augmentation:
+  strategies: ["negation_flip", "antonym_sub", "distractor_clause", "hedge_insert"]
+
+train:
+  model: "toy_linear"
+  test_size: 0.5
+  random_state: 13
+
+eval:
+  metrics: ["accuracy"]
